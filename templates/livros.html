@@ -1,0 +1,63 @@
+<!-- templates/livros.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibliotech - Acervo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f4f4f9;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .livro-card {
+            background: white;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .livro-card h2 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        .erro {
+            color: #d9534f;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Acervo do Bibliotech</h1>
+
+        {% if not livros %}
+        <p class="erro">Nenhum livro encontrado ou não foi possível conectar à API.</p>
+        {% else %}
+        <div>
+            {% for livro in livros %}
+            <div class="livro-card">
+                <!-- Ajuste os nomes (livro.titulo, etc) conforme a resposta do seu DRF -->
+                <h2>{{ livro.titulo }}</h2>
+                <p><strong>Autor:</strong> {{ livro.autor }}</p>
+                <p><strong>Ano:</strong> {{ livro.ano }}</p>
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+</body>
+
+</html>
