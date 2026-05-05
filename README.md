@@ -30,7 +30,7 @@ Siga o passo a passo abaixo para rodar a aplicação na sua máquina:
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/SEU_USUARIO/bibliotech-web.git](https://github.com/SEU_USUARIO/bibliotech-web.git)
+   git clone [https://github.com/renatodesouza/bibliotech-web.git](https://github.com/renatodesouza/bibliotech-web.git)
    cd bibliotech-web
 
 2. Crie e ative um ambiente virtual (Recomendado):
